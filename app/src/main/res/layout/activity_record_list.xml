@@ -36,7 +36,7 @@
             android:layout_weight="1"
             android:text="@string/history_records"
             android:textColor="@color/rgrcolor_normal"
-            android:textSize="20sp"
+            android:textSize="18sp"
             android:textStyle="bold"
             android:gravity="center"/>
 
