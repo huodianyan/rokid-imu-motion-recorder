@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 核心必需：应用基础信息 -->
+    <string name="app_name">IMU 运动记录仪</string>
+    <string name="app_description">无 GPS 依赖，基于 IMU 传感器的运动数据采集工具</string>
+
+    <!-- 主页面相关 -->
+    <string name="title">IMU 运动数据采集</string>
+    <string name="ready_to_record">准备开始记录</string>
+    <string name="recording">正在记录...</string>
+    <string name="paused">已暂停</string>
+    <string name="record_saved">记录已保存</string>
+    <string name="record_paused">记录已暂停</string>
+
+    <!-- 按钮文本 -->
+    <string name="start">开始</string>
+    <string name="pause">暂停</string>
+    <string name="stop">停止</string>
+    <string name="resume">恢复</string>
+    <string name="exit">退出</string>
+    <string name="back">返回</string>
+    <string name="clear_all">清空所有</string>
+    <string name="history_records">历史记录</string>
+    <string name="yes">确定</string>
+    <string name="no">取消</string>
+
+    <!-- 数据项名称（主页面显示） -->
+    <string name="speed">速度</string>
+    <string name="speed_unit">m/s</string>
+    <string name="acceleration">加速度</string>
+    <string name="acceleration_unit">m/s²</string>
+    <string name="distance">距离</string>
+    <string name="distance_unit">m</string>
+    <string name="attitude">姿态角</string>
+    <string name="pitch">俯仰角</string>
+    <string name="roll">横滚角</string>
+    <string name="angle_unit">°</string>
+    <string name="height">高度</string>
+    <string name="height_unit">m</string>
+
+    <!-- 历史记录页面相关 -->
+    <string name="empty_record_list">暂无运动记录</string>
+    <string name="all_records_cleared">所有记录已清空</string>
+    <string name="delete_all">确定删除所有记录？</string>
+    <string name="no_records">暂无运动记录</string>
+
+    <!-- 记录详情页面相关 -->
+    <string name="record_detail">运动详情</string>
+    <string name="start_time">开始时间：</string>
+    <string name="end_time">结束时间：</string>
+    <string name="duration">时长：</string>
+    <string name="total_distance">总距离：</string>
+    <string name="max_speed">最大速度：</string>
+    <string name="avg_speed">平均速度：</string>
+    <string name="max_acceleration">最大加速度：</string>
+    <string name="max_pitch">最大俯仰角：</string>
+    <string name="max_roll">最大横滚角：</string>
+    <string name="max_height">最高高度：</string>
+    <string name="invalid_record">无效的记录</string>
+    <string name="record_not_found">记录不存在</string>
+
+    <!-- 提示信息（可选，用于 Toast/Snackbar） -->
+    <string name="permission_denied">传感器权限被拒绝，无法采集数据</string>
+    <string name="sensor_not_supported">设备不支持 IMU 传感器，无法使用</string>
+    <string name="db_save_failed">记录保存失败，请重试</string>
+</resources>
